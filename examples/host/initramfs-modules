@@ -1,0 +1,5 @@
+# Append to /etc/initramfs-tools/modules
+# Loads vfio-pci in the initramfs, before amdgpu can claim the iGPU
+vfio
+vfio_iommu_type1
+vfio_pci

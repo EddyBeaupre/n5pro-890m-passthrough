@@ -1,0 +1,9 @@
+# Proprietary firmware (AMD / Minisforum): never publish
+*.bin
+*.BIN
+*.rom
+*.fd
+*.raw
+*.dump/
+*.report.txt
+*.guids.csv
