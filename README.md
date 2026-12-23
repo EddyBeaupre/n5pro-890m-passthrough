@@ -122,11 +122,9 @@ By default, Proxmox takes the graphics chip for itself. Here you tell it to leav
 
 ### 3.1 Get this repository
 
-At the top of this GitHub page, click **Code** and copy the HTTPS address. Then, using that address:
-
 ```bash
 apt update && apt install -y git unzip
-git clone PASTE-THE-ADDRESS-HERE /root/n5pro
+git clone https://github.com/EddyBeaupre/n5pro-890m-passthrough.git /root/n5pro
 cd /root/n5pro
 ```
 
